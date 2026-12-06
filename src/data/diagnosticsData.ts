@@ -1,11 +1,19 @@
+import heroLabImg from '../assets/images/hero_diagnostic_lab_1795420910017.jpg';
+import bloodLabImg from '../assets/images/blood_lab_science_1795420910601.jpg';
+import ultrasoundImg from '../assets/images/ultrasound_imaging_1795420909177.jpg';
+import xrayImg from '../assets/images/xray_radiology_1795420908407.jpg';
+import cardiacImg from '../assets/images/cardiac_testing_suite_1795420933558.jpg';
+import clinicianImg from '../assets/images/clinician_editorial_portrait_1795420908721.jpg';
+import receptionImg from '../assets/images/facility_reception_lounge_1795420909365.jpg';
+
 export const MEDIA = {
-  heroLab: '/src/assets/images/hero_diagnostic_lab_1795420910017.jpg',
-  bloodLab: '/src/assets/images/blood_lab_science_1795420910601.jpg',
-  ultrasound: '/src/assets/images/ultrasound_imaging_1795420909177.jpg',
-  xray: '/src/assets/images/xray_radiology_1795420908407.jpg',
-  cardiac: '/src/assets/images/cardiac_testing_suite_1795420933558.jpg',
-  clinician: '/src/assets/images/clinician_editorial_portrait_1795420908721.jpg',
-  reception: '/src/assets/images/facility_reception_lounge_1795420909365.jpg',
+  heroLab: heroLabImg,
+  bloodLab: bloodLabImg,
+  ultrasound: ultrasoundImg,
+  xray: xrayImg,
+  cardiac: cardiacImg,
+  clinician: clinicianImg,
+  reception: receptionImg,
 } as const;
 
 export const CENTRE_INFO = {
