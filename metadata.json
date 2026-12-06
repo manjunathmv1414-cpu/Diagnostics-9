@@ -1,0 +1,6 @@
+{
+  "name": "Klara Diagnostics — Multi-Speciality Diagnostics Centre",
+  "description": "Modern multi-speciality diagnostics centre offering clinical blood laboratory testing, ultrasound, digital X-ray, ECG, TMT cardiac assessment, preventive health packages, and specialist consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

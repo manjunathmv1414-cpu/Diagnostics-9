@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+  --color-brand-olive: #202E07;
+  --color-brand-lime: #D6F1A7;
+  --color-brand-graphite: #404040;
+  --color-brand-soft: #F8F9F6;
+  --color-brand-light-grey: #E9EBE5;
+  --color-brand-pale-olive: #EDF3E4;
+  --color-brand-charcoal: #191919;
+  --color-brand-muted: #A6AAA0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #000000;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #202E07;
+  }
+
+  :focus-visible {
+    outline: 2px solid #202E07;
+    outline-offset: 2px;
+  }
+}
+
+.dark-surface :focus-visible {
+  outline: 2px solid #D6F1A7;
+  outline-offset: 2px;
+}
+
+/* Smooth ECG waveform trace animation */
+@keyframes ecg-dash {
+  0% {
+    stroke-dashoffset: 1200;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes scan-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes subtle-breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+.animate-ecg-trace {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: ecg-dash 5.5s linear infinite;
+}
+
+.animate-scan-slow {
+  animation: scan-rotate 42s linear infinite;
+  transform-origin: center;
+}
+
+.animate-scan-reverse {
+  animation: scan-rotate 58s linear infinite reverse;
+  transform-origin: center;
+}
+
+.animate-breathe {
+  animation: subtle-breathe 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ecg-trace,
+  .animate-scan-slow,
+  .animate-scan-reverse,
+  .animate-breathe {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
